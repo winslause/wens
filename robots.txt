@@ -1,0 +1,15 @@
+# Wenstech Solutions - Robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://wenstech.freedev.app/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 10
+
+# Disallow admin/private areas (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /*.xml$
